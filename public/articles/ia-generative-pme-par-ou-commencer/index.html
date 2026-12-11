@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>IA générative en PME : par où commencer ? · Fil génératif</title>
+<meta name="description" content="Par où une PME peut commencer avec l’IA générative : état de l’adoption, aides publiques, premier cas d’usage, règles internes, sécurité et AI Act.">
+<link rel="canonical" href="https://fil-generatif.vercel.app/articles/ia-generative-pme-par-ou-commencer/">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Comment une PME peut-elle commencer avec l'IA générative ?",
+ "description": "Par où une PME peut commencer avec l’IA générative : état de l’adoption, aides publiques, premier cas d’usage, règles internes, sécurité et AI Act.",
+ "inLanguage": "fr-FR",
+ "datePublished": "2026-12-11",
+ "dateModified": "2026-12-11",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Maelys"
+  },
+  {
+   "@type": "Person",
+   "name": "Mathilde"
+  }
+ ],
+ "publisher": {
+  "@type": "Organization",
+  "name": "Fil génératif (projet pédagogique ISEG)"
+ },
+ "mainEntityOfPage": "https://fil-generatif.vercel.app/articles/ia-generative-pme-par-ou-commencer/",
+ "url": "https://fil-generatif.vercel.app/articles/ia-generative-pme-par-ou-commencer/",
+ "keywords": "IA générative, PME, adoption, Osez l’IA, CNIL, gouvernance",
+ "wordCount": 2020,
+ "isAccessibleForFree": true
+}</script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Combien de PME françaises utilisent déjà l'IA ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Selon l'INSEE, 15 % des entreprises de 10 à 49 salariés implantées en France utilisaient au moins une technologie d'IA en 2025, contre 5 % en 2023 (S01). Sur l'ensemble des entreprises de 10 salariés ou plus, le taux atteint 18 % en 2025, pour une moyenne européenne de 20 % (S01). Ces chiffres couvrent toutes les technologies d'IA, pas seulement l'IA générative."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Existe-t-il une aide publique pour démarrer avec l'IA ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Oui. Dans le cadre du plan « Osez l'IA », les diagnostics Data IA aident les PME et ETI à identifier le potentiel de l'IA dans leur activité, avec une prise en charge de 40 % du coût du diagnostic (S17). Un catalogue officiel de 88 entreprises d'IA, publié par la DGE et Hub France IA, peut être mobilisé dans le cadre du Diag Data IA de Bpifrance (S18)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Peut-on saisir des données clients dans un outil d'IA générative ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "La CNIL recommande de fixer des usages permis et interdits, par exemple ne pas saisir de données personnelles (S03). Avec une API, le fournisseur garde la main sur le système : il faut éviter d'y saisir des données personnelles et examiner le contrat (S04). Pour des données personnelles ou sensibles, la CNIL juge généralement plus opportun et plus sécurisé un déploiement sur site (S04)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Faut-il vérifier ce que produit une IA générative ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Oui. Selon la CNIL, les modèles génératifs ne sont pas des bases de connaissance : ils obéissent à une logique probabiliste et peuvent produire des résultats inexacts mais plausibles, appelés hallucinations (S04). La CNIL recommande donc de tenir compte des limites du système et de former les utilisateurs (S03). Une relecture humaine reste indispensable pour tout contenu engageant l'entreprise."
+   }
+  }
+ ]
+}</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="bandeau" role="note">Projet pédagogique ISEG : contenus d’exercice, non indexés, rédigés avec l’aide de l’IA et relus par l’équipe.</div>
+<header class="site"><div class="wrap brand">
+<a class="logo" href="/">Fil <span>génératif</span></a>
+<nav aria-label="Navigation principale"><ul><li><a href="/">Articles</a></li><li><a href="/a-propos/">À propos</a></li></ul></nav>
+</div></header>
+<main id="contenu"><div class="wrap">
+<p><span class="tag">Article pilier</span></p><h1>Comment une PME peut-elle commencer avec l'IA générative ?</h1><p class="meta">Par Maelys, Mathilde · publié le 11 décembre 2026 · mis à jour le 11 décembre 2026 · environ 9 min de lecture</p><p class="definition">L&#x27;IA générative désigne les systèmes capables de créer des contenus (texte, code informatique, images, audio, vidéo) à partir d&#x27;une demande (S03).</p><p>Elle fonctionne selon une logique probabiliste : un modèle génératif n'est pas une base de connaissance (S04).</p>
+<p>Pour une PME sans équipe data, la vraie question n'est pas de tout transformer d'un coup. C'est de savoir par où commencer, sans prendre de risque inutile. La démarche proposée ici suit les six recommandations publiées par la CNIL pour déployer une IA générative : partir d'un besoin concret, encadrer les usages, tenir compte des limites du système, choisir un mode de déploiement sécurisé, former les utilisateurs et mettre en place une gouvernance adaptée (S03). Elle s'appuie aussi sur les chiffres de l'INSEE et sur les aides publiques qui ciblent le premier frein des entreprises : le manque d'expertise.</p>
+<h2>Où en sont les entreprises françaises, et les PME en particulier, dans l'adoption de l'IA ?</h2>
+<p>L'adoption progresse vite, mais elle reste minoritaire. En 2025, 18 % des entreprises de 10 salariés ou plus implantées en France déclarent utiliser au moins une technologie d'IA, soit 8 points de plus qu'en 2024 (S01). La moyenne de l'Union européenne est de 20 % en 2025 (S01).</p>
+<p>L'édition précédente de la même enquête donnait 10 % en 2024 et 6 % en 2023 (S02). Les deux publications concordent : le taux de 2025 est trois fois celui de 2023 (S01).</p>
+<p>La taille de l'entreprise pèse lourd. Parmi les entreprises de 10 à 49 salariés, 15 % utilisaient l'IA en 2025, contre 5 % en 2023 (S01). En 2024, la part atteignait 33 % parmi les entreprises de 250 salariés ou plus (S02). Attention : ces deux chiffres portent sur des années et des champs différents. Ils montrent un écart lié à la taille, pas une comparaison exacte.</p>
+<p>Une précision utile : l'INSEE mesure l'usage d'« au moins une technologie d'IA », pas uniquement de l'IA générative (S01). Une petite entreprise qui ne s'est pas encore lancée n'est donc pas en retard sur la plupart de ses pairs.</p>
+<h2>Quel est le principal frein, et quelles aides publiques existent pour le lever ?</h2>
+<p>Le manque d'expertise est un frein majeur. La moitié des entreprises qui n'utilisent pas l'IA l'évoquent, et plus de la moitié des entreprises utilisatrices disent en être freinées (S01).</p>
+<p>Le plan gouvernemental « Osez l'IA » répond à ce frein par des diagnostics Data IA. Ils aident les PME et les ETI (entreprises de taille intermédiaire) à identifier le potentiel de l'IA, avec une prise en charge de 40 % du coût du diagnostic (S17). Le plan fixe des objectifs pour 2030 : 80 % des PME et ETI, 50 % des TPE et 100 % des grands groupes utilisant l'IA (S17). Ce sont des cibles, pas des taux d'usage constatés.</p>
+<p>Pour trouver un accompagnement, la DGE (Direction générale des entreprises) et Hub France IA ont publié un catalogue officiel de 88 entreprises d'IA, sélectionnées sur références clients vérifiées (S18). Ce catalogue est mobilisable dans le cadre du Diag Data IA de Bpifrance (S18).</p>
+<h2>Par quel premier cas d'usage commencer ?</h2>
+<p>La première recommandation de la CNIL est de partir d'un besoin concret (S03). Le point de départ est donc un problème identifié dans votre activité, pas un outil choisi pour lui-même.</p>
+<p>La plupart des entreprises ne développent pas leur propre solution. En 2024, sept entreprises sur dix acquièrent leurs logiciels d'IA dans le commerce, prêts à l'emploi (S02). Pour une PME, c'est souvent la porte d'entrée la plus simple.</p>
+<p>Les offres recensées dans le catalogue public comprennent notamment des copilotes métiers et des plateformes RAG (S18). Le RAG est une technique qui permet à un modèle de langage de répondre en s'appuyant sur des documents choisis (S08). Pour approfondir, voir notre article <a href="/articles/rag-documents-entreprise/">RAG : faire répondre une IA à partir des documents de l'entreprise</a>. Si votre besoin consiste plutôt à enchaîner des tâches, l'article <a href="/articles/agent-ia-automatisation-assistant/">Agent IA, automatisation ou assistant : que choisir ?</a> détaille les options.</p>
+<p>Pour des exemples concrets, la plateforme « Accélérez avec l'IA », développée par Bpifrance dans le cadre du plan Osez l'IA, présente plus de 75 cas de déploiement dans tous les secteurs et fonctions de l'entreprise, avec des témoignages de dirigeants (S23).</p>
+<h2>Quelles règles internes fixer avant de déployer ?</h2>
+<p>Avant d'ouvrir un outil à l'équipe, la CNIL recommande d'encadrer les usages : dire ce qui est permis et ce qui est interdit, par exemple ne pas saisir de données personnelles (S03).</p>
+<p>Ces règles doivent tenir compte des limites du système (S03). Les modèles génératifs obéissent à une logique probabiliste et peuvent produire des résultats inexacts mais plausibles, appelés « hallucinations » (S04). Toute production destinée à un client, à un contrat ou à une décision doit donc être relue par une personne compétente.</p>
+<p>La CNIL recommande aussi de former et de sensibiliser les utilisateurs (S03). Sur le plan réglementaire, l'obligation de « maîtrise de l'IA » prévue par l'article 4 du règlement européen sur l'IA (AI Act) s'applique depuis le 2 février 2025 (S15). Notre article <a href="/articles/ai-act-obligations-entreprise/">AI Act : quelles obligations pour une entreprise qui utilise l'IA générative ?</a> détaille ce calendrier.</p>
+<p>Enfin, la CNIL conseille une gouvernance adaptée, en associant dès le départ le DPO (délégué à la protection des données), le RSSI (responsable de la sécurité des systèmes d'information) et les métiers (S03). Dans une PME, ces rôles peuvent être tenus par des personnes déjà en poste ou par un appui extérieur : l'essentiel est qu'ils soient consultés avant le déploiement.</p>
+<h2>Outil prêt à l'emploi, API ou déploiement sur site : comment choisir ?</h2>
+<p>Selon la CNIL, le mode de déploiement (sur site, dans le cloud ou par API) dépend du cas d'usage et des données traitées (S04). Une API (interface de programmation) permet à vos logiciels d'appeler le modèle d'un fournisseur à distance.</p>
+<p>Avec une API, le fournisseur garde la main sur le système : la CNIL recommande d'éviter d'y saisir des données personnelles et d'examiner le contrat (S04). Plus largement, il faut vérifier si un fournisseur externe réutilise les données qui lui sont transmises (S03).</p>
+<p>Pour des données personnelles ou une documentation sensible ou stratégique, par exemple pour un RAG, il semble généralement plus opportun et plus sécurisé de privilégier le déploiement sur site (S04). La CNIL recommande de manière générale de privilégier des systèmes locaux, sécurisés et spécialisés (S03).</p>
+<p>En pratique, trois questions guident le choix : quelles données l'outil va-t-il traiter ? Le fournisseur peut-il les réutiliser ? Que prévoit le contrat ? L'article <a href="/articles/heberger-modele-ia-local/">Faut-il héberger un modèle d'IA en local ?</a> examine l'option sur site en détail.</p>
+<h2>Quels risques de sécurité anticiper dès le départ ?</h2>
+<p>L'ANSSI, l'agence nationale chargée de la cybersécurité, a publié un guide sur la sécurisation d'un système d'IA générative, de l'entraînement au déploiement en production. Il distingue trois phases : entraînement, intégration et déploiement, production (S06). Selon le Journal du Net, ce guide formule une trentaine de recommandations et identifie trois types de menaces : la manipulation de l'IA, l'infection des données d'entraînement et l'exfiltration d'informations (S07).</p>
+<p>La fondation OWASP, qui publie des référentiels de sécurité, place l'injection de prompt en tête de son classement des risques pour les applications de modèles de langage (LLM01) (S11). Le prompt est la consigne donnée à l'IA. Une injection de prompt survient lorsque des entrées modifient le comportement ou les réponses du modèle de façon non voulue ; elle est indirecte quand l'instruction se cache dans un contenu externe lu par le modèle, comme une page web ou un fichier (S22). Le même classement cite la divulgation d'informations sensibles (LLM02) et la désinformation (LLM09) (S11).</p>
+<p>Pour une PME, ces risques justifient les règles vues plus haut : ne pas confier de données sensibles à un outil mal maîtrisé, et relire ce que l'IA produit.</p>
+<h2>Par où commencer : la démarche en six étapes</h2>
+<blockquote>
+<ol>
+<li><strong>Choisir un besoin concret</strong> et délimité dans votre activité (S03).</li>
+<li><strong>Demander un diagnostic Data IA</strong>, dont 40 % du coût est pris en charge (S17), et consulter si besoin le catalogue public de 88 entreprises d'IA (S18).</li>
+<li><strong>Écrire les règles d'usage</strong> : usages permis et interdits, par exemple ne pas saisir de données personnelles (S03) ; relire les résultats, car le modèle peut produire des erreurs plausibles (S04).</li>
+<li><strong>Choisir le mode de déploiement</strong> selon les données traitées (S04), vérifier la réutilisation des données par le fournisseur (S03) et examiner le contrat (S04).</li>
+<li><strong>Former les utilisateurs</strong> (S03), en tenant compte de l'obligation de maîtrise de l'IA applicable depuis le 2 février 2025 (S15).</li>
+<li><strong>Associer le DPO, le RSSI et les métiers</strong> dès le départ (S03) et s'appuyer sur le guide de l'ANSSI (S06) et le classement OWASP (S11) pour la sécurité.</li>
+</ol>
+</blockquote>
+<h2>Pour aller plus loin</h2>
+<ul>
+<li><a href="/articles/rag-documents-entreprise/">Faire répondre une IA à partir des documents de l'entreprise grâce au RAG</a></li>
+<li><a href="/articles/agent-ia-automatisation-assistant/">Agent IA, automatisation ou assistant : que choisir pour un processus ?</a></li>
+<li><a href="/articles/heberger-modele-ia-local/">Faut-il héberger un modèle d'IA en local pour protéger les données ?</a></li>
+<li><a href="/articles/ai-act-obligations-entreprise/">AI Act : les obligations d'une entreprise qui utilise l'IA générative</a></li>
+</ul>
+<h2>Questions fréquentes</h2>
+<h3>Combien de PME françaises utilisent déjà l'IA ?</h3>
+<p>Selon l'INSEE, 15 % des entreprises de 10 à 49 salariés implantées en France utilisaient au moins une technologie d'IA en 2025, contre 5 % en 2023 (S01). Sur l'ensemble des entreprises de 10 salariés ou plus, le taux atteint 18 % en 2025, pour une moyenne européenne de 20 % (S01). Ces chiffres couvrent toutes les technologies d'IA, pas seulement l'IA générative.</p>
+<h3>Existe-t-il une aide publique pour démarrer avec l'IA ?</h3>
+<p>Oui. Dans le cadre du plan « Osez l'IA », les diagnostics Data IA aident les PME et ETI à identifier le potentiel de l'IA dans leur activité, avec une prise en charge de 40 % du coût du diagnostic (S17). Un catalogue officiel de 88 entreprises d'IA, publié par la DGE et Hub France IA, peut être mobilisé dans le cadre du Diag Data IA de Bpifrance (S18).</p>
+<h3>Peut-on saisir des données clients dans un outil d'IA générative ?</h3>
+<p>La CNIL recommande de fixer des usages permis et interdits, par exemple ne pas saisir de données personnelles (S03). Avec une API, le fournisseur garde la main sur le système : il faut éviter d'y saisir des données personnelles et examiner le contrat (S04). Pour des données personnelles ou sensibles, la CNIL juge généralement plus opportun et plus sécurisé un déploiement sur site (S04).</p>
+<h3>Faut-il vérifier ce que produit une IA générative ?</h3>
+<p>Oui. Selon la CNIL, les modèles génératifs ne sont pas des bases de connaissance : ils obéissent à une logique probabiliste et peuvent produire des résultats inexacts mais plausibles, appelés hallucinations (S04). La CNIL recommande donc de tenir compte des limites du système et de former les utilisateurs (S03). Une relecture humaine reste indispensable pour tout contenu engageant l'entreprise.</p>
+<h2>Sources</h2>
+<ul>
+<li>(S01) « Les TIC dans les entreprises en 2025 », Insee Première n° 2120, INSEE, juillet 2026. <a href="https://www.insee.fr/fr/statistiques/9025878">https://www.insee.fr/fr/statistiques/9025878</a></li>
+<li>(S02) « Les TIC dans les entreprises en 2024 », Insee Première n° 2061, INSEE, juillet 2025. <a href="https://www.insee.fr/fr/statistiques/8604126">https://www.insee.fr/fr/statistiques/8604126</a></li>
+<li>(S03) « Comment déployer une IA générative ? La CNIL apporte de premières précisions », CNIL, 18 juillet 2024. <a href="https://cnil.fr/fr/comment-deployer-une-ia-generative-la-cnil-apporte-de-premieres-precisions">https://cnil.fr/fr/comment-deployer-une-ia-generative-la-cnil-apporte-de-premieres-precisions</a></li>
+<li>(S04) « Les questions-réponses de la CNIL sur l'utilisation d'un système d'IA générative », CNIL, 18 juillet 2024. <a href="https://cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative">https://cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative</a></li>
+<li>(S06) « Recommandations de sécurité pour un système d'IA générative », guide ANSSI-PA-102, ANSSI, 29 avril 2024. <a href="https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-pour-un-systeme-dia-generative">https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-pour-un-systeme-dia-generative</a></li>
+<li>(S07) « Comment sécuriser son IA générative : les conseils de l'Anssi », Journal du Net, 2024. <a href="https://www.journaldunet.com/intelligence-artificielle/1530211-comment-securiser-son-ia-generative-les-conseils-de-l-anssi/">https://www.journaldunet.com/intelligence-artificielle/1530211-comment-securiser-son-ia-generative-les-conseils-de-l-anssi/</a></li>
+<li>(S08) Lewis P. et al., « Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks », NeurIPS 2020 (arXiv 2005.11401), mai 2020. <a href="https://arxiv.org/abs/2005.11401">https://arxiv.org/abs/2005.11401</a></li>
+<li>(S11) « Top 10 for LLM Applications 2025 », OWASP, édition 2025. <a href="https://genai.owasp.org/llm-top-10/">https://genai.owasp.org/llm-top-10/</a></li>
+<li>(S15) « Calendrier AI Act : ce qui s'applique, ce que l'omnibus reporte », ActuIA, mise à jour du 6 octobre 2026. <a href="https://www.actuia.com/actualite/calendrier-ai-act-ce-qui-sapplique-ce-quelomnibus-reporte/">https://www.actuia.com/actualite/calendrier-ai-act-ce-qui-sapplique-ce-quelomnibus-reporte/</a></li>
+<li>(S17) « Osez l'IA : un plan pour diffuser l'IA dans toutes les entreprises », ministère de l'Économie, date de publication non indiquée. <a href="https://www.economie.gouv.fr/node/3235980">https://www.economie.gouv.fr/node/3235980</a></li>
+<li>(S18) « Solutions d'IA pour PME (et ETI) : consultez le catalogue de la DGE et Hub France IA », France Num, 31 juillet 2026. <a href="https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/comprendre-et-adopter-lia/solutions-dia-pour-pme-et">https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/comprendre-et-adopter-lia/solutions-dia-pour-pme-et</a></li>
+<li>(S22) « LLM01:2025 Prompt Injection », OWASP GenAI Security Project, 2025. <a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">https://genai.owasp.org/llmrisk/llm01-prompt-injection/</a></li>
+<li>(S23) « Renforcement du plan national Osez l'IA pour sensibiliser les entreprises », DGE, communiqué de presse. <a href="https://www.entreprises.gouv.fr/espace-presse/renforcement-du-plan-national-osez-lia-pour-sensibiliser-les-entreprises">https://www.entreprises.gouv.fr/espace-presse/renforcement-du-plan-national-osez-lia-pour-sensibiliser-les-entreprises</a></li>
+</ul>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Fil génératif · projet pédagogique de l’équipe A (ISEG, MBA 4e année, 2026-2027) · Maelys, Mathilde.</p>
+<p>Site d’exercice non indexé. Chaque fait est relié à une source publique. <a href="/a-propos/">Méthode et IA utilisées</a>.</p>
+</div></footer>
+</body>
+</html>
