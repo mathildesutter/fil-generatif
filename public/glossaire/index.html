@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Glossaire de l’IA générative · Fil génératif</title>
+<meta name="description" content="Glossaire de dix termes de l’IA générative en entreprise (RAG, agent, MCP, injection de prompt, déployeur…), avec la définition retenue et sa source.">
+<link rel="canonical" href="https://fil-generatif.vercel.app/glossaire/">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "DefinedTermSet",
+ "name": "Glossaire de l’IA générative en entreprise",
+ "url": "https://fil-generatif.vercel.app/glossaire/",
+ "inLanguage": "fr-FR",
+ "hasDefinedTerm": [
+  {
+   "@type": "DefinedTerm",
+   "name": "IA générative",
+   "description": "Systèmes capables de créer des contenus (texte, code informatique, images, audio, vidéo) à partir d’une demande."
+  },
+  {
+   "@type": "DefinedTerm",
+   "name": "Hallucination",
+   "description": "Résultat inexact mais plausible produit par un modèle génératif, qui obéit à une logique probabiliste et n’est pas une base de connaissance."
+  },
+  {
+   "@type": "DefinedTerm",
+   "name": "RAG (génération augmentée par récupération)",
+   "description": "Technique qui fait répondre un modèle de langage en s’appuyant sur des documents choisis, retrouvés dans un index par un moteur de recherche."
+  },
+  {
+   "@type": "DefinedTerm",
+   "name": "Workflow",
+   "description": "Système où les modèles de langage et les outils sont orchestrés par des chemins de code prédéfinis."
+  },
+  {
+   "@type": "DefinedTerm",
+   "name": "Agent IA",
+   "description": "Système où le modèle de langage dirige lui-même son processus et l’usage de ses outils."
+  },
+  {
+   "@type": "DefinedTerm",
+   "name": "Assistant IA",
+   "description": "Outil conversationnel où l’humain décide de chaque étape. Définition de travail de l’équipe, utilisée pour distinguer l’assistant de l’agent."
+  },
+  {
+   "@type": "DefinedTerm",
+   "name": "MCP (Model Context Protocol)",
+   "description": "Protocole standard ouvert qui connecte des modèles d’IA à des outils, des données et des applications."
+  },
+  {
+   "@type": "DefinedTerm",
+   "name": "Injection de prompt",
+   "description": "Entrée qui modifie le comportement ou les réponses du modèle de façon non voulue ; elle est indirecte quand l’instruction se cache dans un contenu externe lu par le modèle (page web, fichier)."
+  },
+  {
+   "@type": "DefinedTerm",
+   "name": "Déployeur",
+   "description": "Au sens de l’AI Act, personne ou entreprise qui utilise un système d’IA sous sa propre autorité, sans l’avoir développé."
+  },
+  {
+   "@type": "DefinedTerm",
+   "name": "Maîtrise de l’IA",
+   "description": "Mesures prises par les fournisseurs et les déployeurs pour que leur personnel comprenne les systèmes utilisés, selon son rôle, sa formation et le contexte."
+  }
+ ]
+}</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="bandeau" role="note">Projet pédagogique ISEG : contenus d’exercice, non indexés, rédigés avec l’aide de l’IA et relus par l’équipe.</div>
+<header class="site"><div class="wrap brand">
+<a class="logo" href="/">Fil <span>génératif</span></a>
+<nav aria-label="Navigation principale"><ul><li><a href="/">Articles</a></li><li><a href="/glossaire/">Glossaire</a></li><li><a href="/a-propos/">À propos</a></li></ul></nav>
+</div></header>
+<main id="contenu"><div class="wrap">
+<h1>Glossaire de l’IA générative en entreprise</h1>
+<p>Les dix termes utilisés dans nos articles, avec la définition retenue et sa source. Ce glossaire fixe le vocabulaire commun aux agents de rédaction et à l’équipe.</p>
+<dl class="glossaire">
+<dt>IA générative</dt><dd>Systèmes capables de créer des contenus (texte, code informatique, images, audio, vidéo) à partir d’une demande. <span class="meta">Source : <a href="https://cnil.fr/fr/comment-deployer-une-ia-generative-la-cnil-apporte-de-premieres-precisions">CNIL, 18 juillet 2024</a>.</span></dd>
+<dt>Hallucination</dt><dd>Résultat inexact mais plausible produit par un modèle génératif, qui obéit à une logique probabiliste et n’est pas une base de connaissance. <span class="meta">Source : <a href="https://cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative">CNIL, 18 juillet 2024</a>.</span></dd>
+<dt>RAG (génération augmentée par récupération)</dt><dd>Technique qui fait répondre un modèle de langage en s’appuyant sur des documents choisis, retrouvés dans un index par un moteur de recherche. <span class="meta">Source : <a href="https://arxiv.org/abs/2005.11401">Lewis et al., NeurIPS 2020</a>.</span></dd>
+<dt>Workflow</dt><dd>Système où les modèles de langage et les outils sont orchestrés par des chemins de code prédéfinis. <span class="meta">Source : <a href="https://www.anthropic.com/engineering/building-effective-agents">« Building effective agents », 19 décembre 2024</a>.</span></dd>
+<dt>Agent IA</dt><dd>Système où le modèle de langage dirige lui-même son processus et l’usage de ses outils. <span class="meta">Source : <a href="https://www.anthropic.com/engineering/building-effective-agents">« Building effective agents », 19 décembre 2024</a>.</span></dd>
+<dt>Assistant IA</dt><dd>Outil conversationnel où l’humain décide de chaque étape. Définition de travail de l’équipe, utilisée pour distinguer l’assistant de l’agent. <span class="meta">Source : Glossaire de Fil génératif.</span></dd>
+<dt>MCP (Model Context Protocol)</dt><dd>Protocole standard ouvert qui connecte des modèles d’IA à des outils, des données et des applications. <span class="meta">Source : <a href="https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation">Linux Foundation, 9 décembre 2025</a>.</span></dd>
+<dt>Injection de prompt</dt><dd>Entrée qui modifie le comportement ou les réponses du modèle de façon non voulue ; elle est indirecte quand l’instruction se cache dans un contenu externe lu par le modèle (page web, fichier). <span class="meta">Source : <a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">OWASP, LLM01:2025</a>.</span></dd>
+<dt>Déployeur</dt><dd>Au sens de l’AI Act, personne ou entreprise qui utilise un système d’IA sous sa propre autorité, sans l’avoir développé. <span class="meta">Source : <a href="https://artificialintelligenceact.eu/fr/article/50/">Règlement (UE) 2024/1689, article 50</a>.</span></dd>
+<dt>Maîtrise de l’IA</dt><dd>Mesures prises par les fournisseurs et les déployeurs pour que leur personnel comprenne les systèmes utilisés, selon son rôle, sa formation et le contexte. <span class="meta">Source : <a href="https://artificialintelligenceact.eu/fr/ai-act-explorer/digital-omnibus/">Règlement (UE) 2026/1744, nouvel article 4</a>.</span></dd>
+</dl>
+<p>Pour aller plus loin : <a href="/articles/ia-generative-pme-par-ou-commencer/">Comment une PME peut-elle commencer avec l’IA générative ?</a></p>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Fil génératif · projet pédagogique de l’équipe A (ISEG, MBA 4e année, 2026-2027) · Besarioni, Mathilde.</p>
+<p>Site d’exercice non indexé. Chaque fait est relié à une source publique. <a href="/a-propos/">Méthode et IA utilisées</a>.</p>
+</div></footer>
+</body>
+</html>
