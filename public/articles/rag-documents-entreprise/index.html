@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RAG : une IA qui répond avec vos documents · Fil génératif</title>
+<meta name="description" content="Le RAG fait répondre une IA à partir des documents de l’entreprise : fonctionnement, limites, hébergement, exemple public et risques propres.">
+<link rel="canonical" href="https://fil-generatif.vercel.app/articles/rag-documents-entreprise/">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Comment faire répondre une IA à partir des documents de l'entreprise grâce au RAG ?",
+ "description": "Le RAG fait répondre une IA à partir des documents de l’entreprise : fonctionnement, limites, hébergement, exemple public et risques propres.",
+ "inLanguage": "fr-FR",
+ "datePublished": "2026-12-11",
+ "dateModified": "2026-12-11",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Maelys"
+  },
+  {
+   "@type": "Person",
+   "name": "Mathilde"
+  }
+ ],
+ "publisher": {
+  "@type": "Organization",
+  "name": "Fil génératif (projet pédagogique ISEG)"
+ },
+ "mainEntityOfPage": "https://fil-generatif.vercel.app/articles/rag-documents-entreprise/",
+ "url": "https://fil-generatif.vercel.app/articles/rag-documents-entreprise/",
+ "keywords": "RAG, génération augmentée par récupération, base de connaissances, CNIL, OWASP",
+ "wordCount": 1083,
+ "isAccessibleForFree": true
+}</script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Le RAG revient-il à entraîner l'IA sur mes documents ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Non. Le RAG associe un modèle de langage pré-entraîné à un index de documents interrogé par un moteur de recherche (S08, mai 2020). Le modèle s'appuie sur les passages retrouvés pour répondre. Pour mettre à jour les connaissances, on remplace la mémoire externe, c'est-à-dire les documents de l'index, sans réentraîner le modèle (S08, mai 2020)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Le RAG garantit-il des réponses exactes ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Non. Les modèles génératifs obéissent à une logique probabiliste et peuvent produire des résultats inexacts mais plausibles (S04, juillet 2024). Le RAG ne supprime pas ce risque. La CNIL recommande de tenir compte des limites du système et de former et sensibiliser les utilisateurs (S03, juillet 2024)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Faut-il obligatoirement héberger un RAG sur site ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Non, ce n'est pas une obligation. Pour la CNIL, le mode de déploiement dépend du cas d'usage et des données. Pour une documentation sensible ou stratégique, il lui semble généralement plus opportun et plus sécurisé de privilégier le déploiement sur site (S04, juillet 2024). Avec une API, elle conseille d'éviter les données personnelles et d'examiner le contrat (S04)."
+   }
+  }
+ ]
+}</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="bandeau" role="note">Projet pédagogique ISEG : contenus d’exercice, non indexés, rédigés avec l’aide de l’IA et relus par l’équipe.</div>
+<header class="site"><div class="wrap brand">
+<a class="logo" href="/">Fil <span>génératif</span></a>
+<nav aria-label="Navigation principale"><ul><li><a href="/">Articles</a></li><li><a href="/a-propos/">À propos</a></li></ul></nav>
+</div></header>
+<main id="contenu"><div class="wrap">
+<p><span class="tag">Satellite</span></p><h1>Comment faire répondre une IA à partir des documents de l'entreprise grâce au RAG ?</h1><p class="meta">Par Maelys, Mathilde · publié le 11 décembre 2026 · mis à jour le 11 décembre 2026 · environ 5 min de lecture</p><p class="definition">Le RAG (génération augmentée par récupération, de l&#x27;anglais Retrieval-Augmented Generation) est une technique qui permet à un modèle de langage de répondre en s&#x27;appuyant sur des documents choisis (S08, mai 2020).</p><p>Le terme vient d'un article de recherche publié en 2020 (S08) : il désigne un principe, pas la description des outils actuels du marché.</p>
+<p>Pour une vue d'ensemble de l'IA générative en entreprise, lisez d'abord notre <a href="/articles/ia-generative-pme-par-ou-commencer/">article pilier</a>.</p>
+<h2>Pourquoi une IA générative seule ne suffit-elle pas pour répondre sur nos documents ?</h2>
+<p>Un modèle génératif n'est pas une base de connaissance. Il obéit à une logique probabiliste. Il peut donc produire des résultats inexacts mais plausibles, appelés « hallucinations » (S04, juillet 2024).</p>
+<p>Les auteurs de l'article de 2020 relevaient déjà qu'un modèle sans mémoire externe peut halluciner, a du mal à citer ses sources et peine à mettre à jour ses connaissances (S08, mai 2020).</p>
+<h2>Comment fonctionne le RAG ?</h2>
+<p>Le RAG ne réentraîne pas l'IA sur vos documents. Il lui donne une bibliothèque à consulter. L'article de 2020 combine deux mémoires (S08, mai 2020) :</p>
+<ol>
+<li>L'utilisateur pose une question.</li>
+<li>Un moteur de recherche interroge la mémoire non paramétrique : un index de documents.</li>
+<li>Les passages retrouvés sont transmis à la mémoire paramétrique : le modèle de langage pré-entraîné.</li>
+<li>Le modèle rédige la réponse à partir de la question et de ces passages.</li>
+</ol>
+<p>Un index est un répertoire de documents que le moteur de recherche interroge (S08, mai 2020).</p>
+<p>Nos sources ne détaillent ni l'outillage ni le coût d'un projet RAG en entreprise ; ces points dépendent de l'offre retenue. Le catalogue public de la DGE et de Hub France IA recense des plateformes RAG parmi les offres de 88 entreprises d'IA (S18).</p>
+<h2>Qu'apporte le RAG par rapport à un modèle seul, et élimine-t-il les erreurs ?</h2>
+<p>Avec le RAG, la mémoire externe peut être remplacée pour actualiser les connaissances (S08, mai 2020). On change les documents de l'index, pas le modèle.</p>
+<p>Le RAG ne supprime pas pour autant les hallucinations. Le modèle reste probabiliste (S04, juillet 2024). La CNIL recommande de tenir compte des limites du système et de former les utilisateurs (S03, juillet 2024).</p>
+<h2>Où héberger un RAG alimenté par des documents sensibles ?</h2>
+<p>Un RAG fait lire vos documents à l'IA : leur sensibilité guide l'hébergement. Selon la CNIL, le mode de déploiement (sur site, cloud ou API) dépend du cas d'usage et des données (S04, juillet 2024).</p>
+<p>Pour une documentation sensible ou stratégique, par exemple pour un RAG, la CNIL estime qu'il « semble généralement plus opportun et plus sécurisé » de privilégier le déploiement sur site, c'est-à-dire sur vos propres serveurs (S04, juillet 2024). C'est une orientation, pas une obligation.</p>
+<p>Avec une API (interface qui envoie vos requêtes vers le système d'un fournisseur), le fournisseur garde la main sur le système. La CNIL conseille alors de ne pas y saisir de données personnelles et d'examiner le contrat (S04, juillet 2024). Elle recommande aussi de privilégier des systèmes locaux, sécurisés et spécialisés, et de vérifier si un fournisseur externe réutilise les données (S03, juillet 2024). Pour approfondir : <a href="/articles/heberger-modele-ia-local/">notre article sur l'hébergement local</a>.</p>
+<h2>Existe-t-il un exemple public de RAG déployé en France ?</h2>
+<p>Oui. Dans son bac à sable consacré aux services publics, la CNIL décrit le cas d'un service public de l'emploi (S05, mars 2025). Pour un outil de recommandation de formations, ce service a utilisé un grand modèle de langage alimenté en RAG. Il s'appuie sur un modèle de langage ouvert déployé sur site, choisi après une étude comparative de modèles (S05, mars 2025).</p>
+<h2>Quels risques de sécurité spécifiques surveiller ?</h2>
+<p>Le classement 2025 de l'OWASP sur les applications de grands modèles de langage place en premier risque l'injection de prompt (LLM01), le <em>prompt</em> désignant l'instruction donnée au modèle (S11, 2025). Il cite aussi la divulgation d'informations sensibles (LLM02) (S11, 2025).</p>
+<p>Le guide de l'ANSSI publié le 29 avril 2024 couvre la sécurisation d'un système d'IA générative en trois phases : entraînement, intégration et déploiement, production (S06). Selon le Journal du Net, qui rapporte ce guide, l'ANSSI identifie trois types de menaces : la manipulation de l'IA, l'infection des données d'entraînement et l'exfiltration d'informations (S07, 2024).</p>
+<p>Deux risques concernent directement le RAG. Le premier est l'injection indirecte : une instruction cachée dans un document de l'index, par exemple une page web ou un fichier, peut modifier le comportement du modèle qui le lit (S22). Le second figure au même classement sous le nom LLM08, « faiblesses des vecteurs et des embeddings » : il vise la manière dont les documents sont transformés et stockés pour la recherche (S11). Un document ajouté à l'index doit donc être contrôlé comme une entrée, pas seulement comme une ressource.</p>
+<h2>Questions fréquentes</h2>
+<h3>Le RAG revient-il à entraîner l'IA sur mes documents ?</h3>
+<p>Non. Le RAG associe un modèle de langage pré-entraîné à un index de documents interrogé par un moteur de recherche (S08, mai 2020). Le modèle s'appuie sur les passages retrouvés pour répondre. Pour mettre à jour les connaissances, on remplace la mémoire externe, c'est-à-dire les documents de l'index, sans réentraîner le modèle (S08, mai 2020).</p>
+<h3>Le RAG garantit-il des réponses exactes ?</h3>
+<p>Non. Les modèles génératifs obéissent à une logique probabiliste et peuvent produire des résultats inexacts mais plausibles (S04, juillet 2024). Le RAG ne supprime pas ce risque. La CNIL recommande de tenir compte des limites du système et de former et sensibiliser les utilisateurs (S03, juillet 2024).</p>
+<h3>Faut-il obligatoirement héberger un RAG sur site ?</h3>
+<p>Non, ce n'est pas une obligation. Pour la CNIL, le mode de déploiement dépend du cas d'usage et des données. Pour une documentation sensible ou stratégique, il lui semble généralement plus opportun et plus sécurisé de privilégier le déploiement sur site (S04, juillet 2024). Avec une API, elle conseille d'éviter les données personnelles et d'examiner le contrat (S04).</p>
+<h2>Sources</h2>
+<ul>
+<li>(S03) « Comment déployer une IA générative ? La CNIL apporte de premières précisions », CNIL, 18 juillet 2024. <a href="https://cnil.fr/fr/comment-deployer-une-ia-generative-la-cnil-apporte-de-premieres-precisions">https://cnil.fr/fr/comment-deployer-une-ia-generative-la-cnil-apporte-de-premieres-precisions</a></li>
+<li>(S04) « Les questions-réponses de la CNIL sur l'utilisation d'un système d'IA générative », CNIL, 18 juillet 2024. <a href="https://cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative">https://cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative</a></li>
+<li>(S05) « Bac à sable IA et services publics : les recommandations de la CNIL aux lauréats », CNIL, mars 2025. <a href="https://cnil.fr/sites/cnil/files/2025-04/bac_a_sable_recommandations.pdf">https://cnil.fr/sites/cnil/files/2025-04/bac_a_sable_recommandations.pdf</a></li>
+<li>(S06) « Recommandations de sécurité pour un système d'IA générative », guide ANSSI-PA-102, ANSSI, 29 avril 2024. <a href="https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-pour-un-systeme-dia-generative">https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-pour-un-systeme-dia-generative</a></li>
+<li>(S07) « Comment sécuriser son IA générative : les conseils de l'Anssi », Journal du Net, 2024. <a href="https://www.journaldunet.com/intelligence-artificielle/1530211-comment-securiser-son-ia-generative-les-conseils-de-l-anssi/">https://www.journaldunet.com/intelligence-artificielle/1530211-comment-securiser-son-ia-generative-les-conseils-de-l-anssi/</a></li>
+<li>(S08) Lewis P. et al., « Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks », NeurIPS 2020 (arXiv 2005.11401), mai 2020. <a href="https://arxiv.org/abs/2005.11401">https://arxiv.org/abs/2005.11401</a></li>
+<li>(S11) « Top 10 for LLM Applications 2025 », OWASP, 2025. <a href="https://genai.owasp.org/llm-top-10/">https://genai.owasp.org/llm-top-10/</a></li>
+<li>(S18) « Solutions d'IA pour PME (et ETI) : consultez le catalogue de la DGE et Hub France IA », France Num, 31 juillet 2026. <a href="https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/comprendre-et-adopter-lia/solutions-dia-pour-pme-et">https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/comprendre-et-adopter-lia/solutions-dia-pour-pme-et</a></li>
+<li>(S22) « LLM01:2025 Prompt Injection », OWASP GenAI Security Project, 2025. <a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">https://genai.owasp.org/llmrisk/llm01-prompt-injection/</a></li>
+</ul>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Fil génératif · projet pédagogique de l’équipe A (ISEG, MBA 4e année, 2026-2027) · Maelys, Mathilde.</p>
+<p>Site d’exercice non indexé. Chaque fait est relié à une source publique. <a href="/a-propos/">Méthode et IA utilisées</a>.</p>
+</div></footer>
+</body>
+</html>
