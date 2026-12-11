@@ -1,0 +1,35 @@
+:root{--ink:#14213d;--muted:#4a5568;--line:#d9dee7;--bg:#ffffff;--soft:#f3f5f9;--accent:#1d4ed8;--accent-dark:#1e3a8a;--warn:#7c2d12;--warnbg:#fff4e5}
+*{box-sizing:border-box}
+html{font-size:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:var(--accent);text-underline-offset:2px}
+a:hover{color:var(--accent-dark)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:10}
+.skip:focus{left:0}
+.bandeau{background:var(--warnbg);color:var(--warn);border-bottom:1px solid #f3d3a8;padding:.6rem 1rem;font-size:.92rem;text-align:center}
+header.site{border-bottom:1px solid var(--line)}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.2rem}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 0;flex-wrap:wrap}
+.brand a.logo{font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.brand a.logo span{color:var(--accent)}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1.2rem}
+nav a{font-weight:600}
+main{padding:2rem 0 3rem}
+h1{font-size:2rem;line-height:1.2;margin:.2rem 0 1rem;letter-spacing:-.01em}
+h2{font-size:1.4rem;line-height:1.3;margin:2.2rem 0 .8rem}
+h3{font-size:1.12rem;margin:1.6rem 0 .5rem}
+p,li{font-size:1.06rem}
+.meta{color:var(--muted);font-size:.95rem;margin-bottom:1.5rem}
+.definition{background:var(--soft);border-left:4px solid var(--accent);padding:1rem 1.2rem;margin:0 0 1.6rem;font-size:1.1rem}
+table{border-collapse:collapse;width:100%;margin:1.2rem 0;font-size:.98rem}
+caption{text-align:left;font-weight:700;margin-bottom:.4rem}
+th,td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.cards li{border:1px solid var(--line);border-radius:10px;padding:1.1rem 1.2rem}
+.cards h2,.cards h3{margin:.1rem 0 .4rem;font-size:1.18rem}
+.tag{display:inline-block;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent-dark);background:#e8eefc;border-radius:4px;padding:.1rem .45rem}
+.sources li{font-size:.96rem;word-break:break-word}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:1.5rem 0 2.5rem}
+@media (max-width:600px){h1{font-size:1.6rem}}
