@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Agent IA, workflow ou assistant : que choisir ? · Fil génératif</title>
+<meta name="description" content="Workflow, agent ou assistant : ce qui les distingue, comment choisir pour automatiser un processus, le rôle du protocole MCP et les risques des agents.">
+<link rel="canonical" href="https://fil-generatif.vercel.app/articles/agent-ia-automatisation-assistant/">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Agent IA, automatisation ou assistant : quelle différence pour automatiser un processus en entreprise ?",
+ "description": "Workflow, agent ou assistant : ce qui les distingue, comment choisir pour automatiser un processus, le rôle du protocole MCP et les risques des agents.",
+ "inLanguage": "fr-FR",
+ "datePublished": "2026-12-11",
+ "dateModified": "2026-12-11",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Maelys"
+  },
+  {
+   "@type": "Person",
+   "name": "Mathilde"
+  }
+ ],
+ "publisher": {
+  "@type": "Organization",
+  "name": "Fil génératif (projet pédagogique ISEG)"
+ },
+ "mainEntityOfPage": "https://fil-generatif.vercel.app/articles/agent-ia-automatisation-assistant/",
+ "url": "https://fil-generatif.vercel.app/articles/agent-ia-automatisation-assistant/",
+ "keywords": "agent IA, workflow, automatisation, MCP, agentivité excessive",
+ "wordCount": 981,
+ "isAccessibleForFree": true
+}</script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Un agent IA est-il toujours plus performant qu'un workflow ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Non. Un workflow suit des chemins de code prédéfinis et offre prévisibilité et cohérence pour des tâches bien définies (S09). Un agent dirige lui-même ses étapes et ses outils (S09), ce qui expose au risque d'agentivité excessive (S11). La recommandation est de chercher la solution la plus simple possible et de n'ajouter de la complexité que si nécessaire (S09)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Quelle est la différence entre un assistant et un agent ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Selon la définition de travail du glossaire de Fil génératif, un assistant IA est un outil conversationnel où l'humain décide de chaque étape. Un agent est un système où le modèle de langage dirige dynamiquement son processus et l'usage de ses outils (S09). La différence tient donc à qui décide : la personne ou le modèle."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Qu'est-ce que le Model Context Protocol ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Le Model Context Protocol (MCP) est un protocole standard ouvert qui connecte des modèles d'IA à des outils, des données et des applications (S10). Au 9 décembre 2025, plus de 10 000 serveurs MCP avaient été publiés (S10), un chiffre qui a pu évoluer depuis. Le protocole est confié à une fondation dirigée par la Linux Foundation (S10)."
+   }
+  }
+ ]
+}</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="bandeau" role="note">Projet pédagogique ISEG : contenus d’exercice, non indexés, rédigés avec l’aide de l’IA et relus par l’équipe.</div>
+<header class="site"><div class="wrap brand">
+<a class="logo" href="/">Fil <span>génératif</span></a>
+<nav aria-label="Navigation principale"><ul><li><a href="/">Articles</a></li><li><a href="/a-propos/">À propos</a></li></ul></nav>
+</div></header>
+<main id="contenu"><div class="wrap">
+<p><span class="tag">Satellite</span></p><h1>Agent IA, automatisation ou assistant : quelle différence pour automatiser un processus en entreprise ?</h1><p class="meta">Par Maelys, Mathilde · publié le 11 décembre 2026 · mis à jour le 11 décembre 2026 · environ 4 min de lecture</p><p class="definition">Un agent IA est un système qui laisse un modèle de langage diriger lui-même son processus et l&#x27;usage de ses outils (S09).</p><p>Le modèle de langage, ou LLM, est le programme qui génère le texte. Deux autres options existent : le workflow et l'assistant. Pour un processus bien défini, la règle est simple : moins d'autonomie, plus de fiabilité.</p>
+<h2>Qu'est-ce qu'une automatisation de type workflow avec un modèle de langage ?</h2>
+<p>Un workflow désigne des « systèmes où les LLM et les outils sont orchestrés par des chemins de code prédéfinis » (S09). Les étapes sont écrites à l'avance. Le modèle intervient à des endroits précis, par exemple pour résumer une demande, mais ne choisit pas l'étape suivante. Pour des tâches bien définies, le workflow offre prévisibilité et cohérence (S09).</p>
+<h2>Qu'est-ce qu'un agent IA ?</h2>
+<p>Un agent désigne des « systèmes où les LLM dirigent dynamiquement leurs propres processus et l'usage de leurs outils » (S09). C'est le modèle qui décide quelle action mener et avec quel outil.</p>
+<table>
+<thead><tr><th>Critère</th><th>Workflow</th><th>Agent IA</th></tr></thead>
+<tbody>
+<tr><td>Qui décide des étapes ?</td><td>Le code, défini à l'avance (S09)</td><td>Le modèle lui-même (S09)</td></tr>
+<tr><td>Atout</td><td>Prévisibilité et cohérence (S09)</td><td>Choix dynamique des étapes et des outils (S09)</td></tr>
+<tr><td>Usage recommandé</td><td>Tâches bien définies (S09)</td><td>Quand la solution simple ne suffit pas (S09)</td></tr>
+<tr><td>Risque cité par l'OWASP</td><td>Non précisé par nos sources</td><td>Agentivité excessive, LLM06 (S11)</td></tr>
+</tbody>
+</table>
+<p>L'agent n'est donc pas supérieur par principe : c'est un niveau d'autonomie plus élevé.</p>
+<h2>Qu'est-ce qu'un assistant IA, et en quoi diffère-t-il ?</h2>
+<p>Nos sources n'en donnent pas de définition. Nous retenons une définition de travail, issue du glossaire de Fil génératif : un assistant IA est un outil conversationnel où l'humain décide de chaque étape. C'est une convention de vocabulaire, pas un fait sourcé.</p>
+<p>La différence tient à qui décide : le code dans un workflow, le modèle dans un agent, l'utilisateur avec un assistant.</p>
+<h2>Comment choisir la bonne option pour mon processus ?</h2>
+<p>Partez d'un besoin concret (S03). Cherchez ensuite la solution la plus simple possible et n'ajoutez de la complexité que si nécessaire (S09). Posez-vous ces questions, dans l'ordre :</p>
+<ol>
+<li><strong>Quel besoin précis voulez-vous couvrir ?</strong> Traitement de demandes, saisie, suivi : nommez-le avant de choisir (S03).</li>
+<li><strong>Une personne doit-elle décider de chaque étape ?</strong> Un assistant, au sens de notre définition de travail, peut suffire.</li>
+<li><strong>Pouvez-vous décrire les étapes à l'avance ?</strong> Un workflow apporte alors prévisibilité et cohérence (S09).</li>
+<li><strong>Aucun chemin fixe ne fonctionne ?</strong> Alors seulement, un agent peut se justifier (S09).</li>
+<li><strong>Avez-vous limité ce que l'agent peut faire ?</strong> Sinon, le risque d'agentivité excessive augmente (S11).</li>
+</ol>
+<p>Pour la démarche globale de déploiement, voir <a href="/articles/ia-generative-pme-par-ou-commencer/">notre article pilier</a>.</p>
+<h2>Comment un agent accède-t-il aux outils et aux données de l'entreprise ?</h2>
+<p>Le Model Context Protocol (MCP) est un protocole standard ouvert qui connecte des modèles d'IA à des outils, des données et des applications (S10). Un protocole est un ensemble de règles communes qui permet à des logiciels de dialoguer. Au 9 décembre 2025, plus de 10 000 serveurs MCP avaient été publiés (S10) ; ce chiffre a pu évoluer. Le protocole a été confié à une fondation dirigée par la Linux Foundation (S10).</p>
+<p>Chaque connexion élargit ce que l'agent peut faire, et donc la surface de risque.</p>
+<h2>Quels risques propres aux agents dois-je anticiper ?</h2>
+<p>Le référentiel de l'OWASP, communauté spécialisée en sécurité applicative, place l'injection de prompt (LLM01) au premier rang des risques des applications de LLM (S11). Une injection de prompt survient lorsque des entrées modifient le comportement ou les réponses du modèle de façon non voulue ; elle est indirecte quand l'instruction se cache dans un contenu externe lu par le modèle, comme une page web ou un fichier (S22). Il cite aussi l'agentivité excessive (LLM06) (S11). Pour un agent, l'enjeu est concret : plus il dispose d'outils et de droits, plus une instruction détournée peut produire d'actions.</p>
+<p>Selon le Journal du Net (S07), qui rapporte le guide de l'ANSSI (S06), les menaces identifiées incluent la manipulation de l'IA et l'exfiltration d'informations. Ce guide couvre la sécurisation d'un système d'IA générative, de l'entraînement à la production (S06).</p>
+<h2>Questions fréquentes</h2>
+<h3>Un agent IA est-il toujours plus performant qu'un workflow ?</h3>
+<p>Non. Un workflow suit des chemins de code prédéfinis et offre prévisibilité et cohérence pour des tâches bien définies (S09). Un agent dirige lui-même ses étapes et ses outils (S09), ce qui expose au risque d'agentivité excessive (S11). La recommandation est de chercher la solution la plus simple possible et de n'ajouter de la complexité que si nécessaire (S09).</p>
+<h3>Quelle est la différence entre un assistant et un agent ?</h3>
+<p>Selon la définition de travail du glossaire de Fil génératif, un assistant IA est un outil conversationnel où l'humain décide de chaque étape. Un agent est un système où le modèle de langage dirige dynamiquement son processus et l'usage de ses outils (S09). La différence tient donc à qui décide : la personne ou le modèle.</p>
+<h3>Qu'est-ce que le Model Context Protocol ?</h3>
+<p>Le Model Context Protocol (MCP) est un protocole standard ouvert qui connecte des modèles d'IA à des outils, des données et des applications (S10). Au 9 décembre 2025, plus de 10 000 serveurs MCP avaient été publiés (S10), un chiffre qui a pu évoluer depuis. Le protocole est confié à une fondation dirigée par la Linux Foundation (S10).</p>
+<h2>Sources</h2>
+<ul>
+<li>(S03) « Comment déployer une IA générative ? La CNIL apporte de premières précisions », CNIL, 18 juillet 2024. <a href="https://cnil.fr/fr/comment-deployer-une-ia-generative-la-cnil-apporte-de-premieres-precisions">https://cnil.fr/fr/comment-deployer-une-ia-generative-la-cnil-apporte-de-premieres-precisions</a></li>
+<li>(S06) « Recommandations de sécurité pour un système d'IA générative », guide ANSSI-PA-102, ANSSI, 29 avril 2024. <a href="https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-pour-un-systeme-dia-generative">https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-pour-un-systeme-dia-generative</a></li>
+<li>(S07) « Comment sécuriser son IA générative : les conseils de l'Anssi », Journal du Net, 2024. <a href="https://www.journaldunet.com/intelligence-artificielle/1530211-comment-securiser-son-ia-generative-les-conseils-de-l-anssi/">https://www.journaldunet.com/intelligence-artificielle/1530211-comment-securiser-son-ia-generative-les-conseils-de-l-anssi/</a></li>
+<li>(S09) « Building effective agents », article d'ingénierie, 19 décembre 2024. <a href="https://www.anthropic.com/engineering/building-effective-agents">https://www.anthropic.com/engineering/building-effective-agents</a></li>
+<li>(S10) « Linux Foundation Announces the Formation of the Agentic AI Foundation (AAIF) », Linux Foundation, 9 décembre 2025. <a href="https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation">https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation</a></li>
+<li>(S11) « Top 10 for LLM Applications 2025 », OWASP, 2025. <a href="https://genai.owasp.org/llm-top-10/">https://genai.owasp.org/llm-top-10/</a></li>
+<li>(S22) « LLM01:2025 Prompt Injection », OWASP GenAI Security Project, 2025. <a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">https://genai.owasp.org/llmrisk/llm01-prompt-injection/</a></li>
+</ul>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Fil génératif · projet pédagogique de l’équipe A (ISEG, MBA 4e année, 2026-2027) · Maelys, Mathilde.</p>
+<p>Site d’exercice non indexé. Chaque fait est relié à une source publique. <a href="/a-propos/">Méthode et IA utilisées</a>.</p>
+</div></footer>
+</body>
+</html>
