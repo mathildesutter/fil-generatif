@@ -33,3 +33,5 @@ th{background:var(--soft)}
 .sources li{font-size:.96rem;word-break:break-word}
 footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:1.5rem 0 2.5rem}
 @media (max-width:600px){h1{font-size:1.6rem}}
+.glossaire dt{font-weight:700;font-size:1.1rem;margin-top:1.4rem}
+.glossaire dd{margin:.3rem 0 0;}
