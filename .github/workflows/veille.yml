@@ -1,0 +1,32 @@
+name: Veille et proposition de briefs
+
+on:
+  workflow_dispatch:        # lancement manuel (preuves d'exécution)
+  schedule:
+    - cron: "17 7 * * 1"    # chaque lundi à 7 h 17 UTC
+
+permissions:
+  contents: write           # pour enregistrer la file d'attente et le journal
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Lire la veille et proposer des briefs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-flash-latest
+          MAX_PROPOSITIONS: "2"
+        run: python automation/veille.py
+      - name: Enregistrer la file d'attente (en attente de validation humaine)
+        if: always()
+        run: |
+          git config user.name "veille-bot"
+          git config user.email "veille-bot@users.noreply.github.com"
+          git add automation/file_attente.csv automation/journal.csv || true
+          git diff --cached --quiet || git commit -m "Veille : nouvelles propositions de briefs à valider [skip ci]"
+          git push
