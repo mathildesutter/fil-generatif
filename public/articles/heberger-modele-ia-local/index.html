@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Héberger un modèle d’IA en local : utile ? · Fil génératif</title>
+<meta name="description" content="Héberger un modèle d’IA sur site protège-t-il les données ? Modes de déploiement, recommandations de la CNIL, menaces, modèles ouverts et compétences.">
+<link rel="canonical" href="https://fil-generatif.vercel.app/articles/heberger-modele-ia-local/">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Faut-il héberger un modèle d'IA en local pour protéger les données de l'entreprise ?",
+ "description": "Héberger un modèle d’IA sur site protège-t-il les données ? Modes de déploiement, recommandations de la CNIL, menaces, modèles ouverts et compétences.",
+ "inLanguage": "fr-FR",
+ "datePublished": "2026-12-11",
+ "dateModified": "2026-12-11",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Maelys"
+  },
+  {
+   "@type": "Person",
+   "name": "Mathilde"
+  }
+ ],
+ "publisher": {
+  "@type": "Organization",
+  "name": "Fil génératif (projet pédagogique ISEG)"
+ },
+ "mainEntityOfPage": "https://fil-generatif.vercel.app/articles/heberger-modele-ia-local/",
+ "url": "https://fil-generatif.vercel.app/articles/heberger-modele-ia-local/",
+ "keywords": "modèle local, souveraineté, déploiement sur site, API, CNIL, ANSSI",
+ "wordCount": 1133,
+ "isAccessibleForFree": true
+}</script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "L'hébergement local est-il obligatoire pour traiter des données personnelles avec l'IA ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Non. La CNIL indique que, pour des données personnelles ou une documentation sensible, il « semble généralement » plus opportun et plus sécurisé de privilégier le sur site (S04). C'est une recommandation nuancée, pas une obligation."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Un modèle installé sur nos serveurs nous rend-il conformes et protégés ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Non. L'hébergement local ne garantit ni la sécurité ni la conformité. Selon le Journal du Net, le guide de l'ANSSI identifie trois types de menaces : manipulation de l'IA, infection des données d'entraînement et exfiltration d'informations (S07). L'OWASP classe l'injection de prompt et la divulgation d'informations sensibles parmi les principaux risques des applications de LLM (S11)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Que vérifier avant de confier des données à un fournisseur d'IA externe ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Avec une API, le fournisseur garde la main sur le système (S04). La CNIL recommande d'examiner le contrat (S04) et de vérifier si le fournisseur réutilise les données transmises (S03)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Une PME a-t-elle les compétences pour héberger un modèle en local ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "C'est le point critique. En 2025, la moitié des entreprises qui n'utilisent pas l'IA évoquent le manque d'expertise, et plus de la moitié des utilisatrices s'en disent freinées (S01). Évaluez donc vos compétences internes avant de choisir le sur site. La CNIL recommande d'associer dès le départ le DPO, le RSSI et les métiers (S03)."
+   }
+  }
+ ]
+}</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="bandeau" role="note">Projet pédagogique ISEG : contenus d’exercice, non indexés, rédigés avec l’aide de l’IA et relus par l’équipe.</div>
+<header class="site"><div class="wrap brand">
+<a class="logo" href="/">Fil <span>génératif</span></a>
+<nav aria-label="Navigation principale"><ul><li><a href="/">Articles</a></li><li><a href="/a-propos/">À propos</a></li></ul></nav>
+</div></header>
+<main id="contenu"><div class="wrap">
+<p><span class="tag">Satellite</span></p><h1>Faut-il héberger un modèle d'IA en local pour protéger les données de l'entreprise ?</h1><p class="meta">Par Maelys, Mathilde · publié le 11 décembre 2026 · mis à jour le 11 décembre 2026 · environ 5 min de lecture</p><p class="definition">L&#x27;hébergement sur site d&#x27;un modèle d&#x27;IA est un mode de déploiement qui fait fonctionner le modèle sur l&#x27;infrastructure de l&#x27;entreprise, au lieu du cloud ou d&#x27;un accès par API (S04).</p><p>Une API (interface de programmation) est le point d'accès par lequel un logiciel interroge, à distance, un modèle géré par un fournisseur.</p>
+<p><strong>Réponse courte :</strong> pas systématiquement. La CNIL oriente vers le sur site pour les données personnelles et sensibles (S03, S04). Mais un modèle installé chez soi reste exposé aux menaces décrites par l'ANSSI et l'OWASP (S06, S07, S11) et suppose une expertise qui manque à beaucoup d'entreprises : la moitié des non-utilisatrices de l'IA citent ce manque (S01, données 2025). Vue d'ensemble : <a href="/articles/ia-generative-pme-par-ou-commencer/">notre article pilier</a>.</p>
+<h2>Quels modes de déploiement existent, et de quoi dépend le choix ?</h2>
+<p>La CNIL distingue trois modes de déploiement : sur site, cloud et API (S04, 18 juillet 2024). Selon elle, le choix dépend du cas d'usage et des données traitées (S04).</p>
+<h2>Quels risques pour mes données avec une API ou un fournisseur externe ?</h2>
+<p>Avec une API, le fournisseur garde la main sur le système (S04). La CNIL conseille donc d'éviter d'y saisir des données personnelles et d'examiner le contrat (S04). Elle recommande aussi de vérifier si un fournisseur externe réutilise les données qui lui sont transmises (S03, 18 juillet 2024).</p>
+<h2>Dans quels cas l'hébergement sur site est-il recommandé ?</h2>
+<p>Pour des données personnelles ou une documentation sensible ou stratégique, la CNIL estime qu'« il semble généralement plus opportun et plus sécurisé » de privilégier le déploiement sur site, par exemple pour un RAG (S04). Le RAG est une technique qui permet à un modèle de langage de répondre en s'appuyant sur des documents choisis (S08) : voir notre article <a href="/articles/rag-documents-entreprise/">RAG : faire répondre une IA à partir des documents de l'entreprise</a>. Parmi ses six recommandations, la CNIL invite à privilégier des systèmes locaux, sécurisés et spécialisés (S03).</p>
+<p>C'est une orientation, pas une obligation. Grille de repères :</p>
+<table>
+<thead><tr><th>Type de données</th><th>Orientation</th><th>Sources</th></tr></thead>
+<tbody>
+<tr><td>Données personnelles (clients, salariés)</td><td>Sur site généralement plus opportun ; avec une API, ne pas les saisir</td><td>S04, S03</td></tr>
+<tr><td>Documents sensibles ou stratégiques (par exemple une base documentaire pour un RAG)</td><td>Sur site généralement plus opportun et plus sécurisé</td><td>S04</td></tr>
+<tr><td>Données non sensibles</td><td>Choix selon le cas d'usage ; examiner le contrat et vérifier la réutilisation des données</td><td>S04, S03</td></tr>
+</tbody>
+</table>
+<h2>Peut-on légalement installer un modèle chez soi, et des organisations françaises le font-elles ?</h2>
+<p>Des modèles ouverts sont publiés sous licence libre Apache 2.0 (S16). Avant tout déploiement, lisez toutefois le texte de la licence et ses conditions.</p>
+<p>Exemple : un service public de l'emploi a utilisé, pour un outil de recommandation de formations, un grand modèle de langage alimenté en RAG. Ce modèle repose sur un modèle ouvert déployé sur site, choisi après une étude comparative de modèles (S05, mars 2025).</p>
+<h2>Un modèle hébergé en local est-il sécurisé par défaut ?</h2>
+<p>Non. Le guide de l'ANSSI couvre la sécurisation d'un système d'IA générative, de l'entraînement jusqu'à la production. Il distingue trois phases : entraînement, intégration et déploiement, production (S06, 29 avril 2024).</p>
+<p>Selon le Journal du Net, qui rapporte ce guide, l'ANSSI formule une trentaine de recommandations et identifie trois types de menaces : la manipulation de l'IA, l'infection des données d'entraînement et l'exfiltration d'informations (S07, 2024).</p>
+<p>Le Top 10 de l'OWASP pour les applications de LLM (grands modèles de langage) place l'injection de prompt en premier risque, LLM01 (S11). Une injection de prompt survient lorsque des entrées modifient le comportement ou les réponses du modèle de façon non voulue ; elle est indirecte quand l'instruction se cache dans un contenu externe lu par le modèle, comme une page web ou un fichier (S22). Le même classement retient la divulgation d'informations sensibles, LLM02 (S11). Rien dans ce classement ne les limite aux modèles accessibles par API : un modèle hébergé sur site y reste exposé (S11).</p>
+<h2>Quelles ressources faut-il pour héberger un modèle en local ?</h2>
+<p>En 2025, la moitié des entreprises qui n'utilisent pas l'IA évoquent le manque d'expertise. Plus de la moitié des entreprises utilisatrices disent aussi être freinées par ce manque (S01, juillet 2026).</p>
+<p>Nos sources ne chiffrent ni le matériel ni les profils nécessaires : ces coûts sont à établir avec les prestataires consultés.</p>
+<p>La CNIL recommande enfin de former et sensibiliser les utilisateurs. Elle conseille une gouvernance qui associe dès le départ le DPO (délégué à la protection des données), le RSSI (responsable de la sécurité des systèmes d'information) et les métiers (S03).</p>
+<h2>Questions fréquentes</h2>
+<h3>L'hébergement local est-il obligatoire pour traiter des données personnelles avec l'IA ?</h3>
+<p>Non. La CNIL indique que, pour des données personnelles ou une documentation sensible, il « semble généralement » plus opportun et plus sécurisé de privilégier le sur site (S04). C'est une recommandation nuancée, pas une obligation.</p>
+<h3>Un modèle installé sur nos serveurs nous rend-il conformes et protégés ?</h3>
+<p>Non. L'hébergement local ne garantit ni la sécurité ni la conformité. Selon le Journal du Net, le guide de l'ANSSI identifie trois types de menaces : manipulation de l'IA, infection des données d'entraînement et exfiltration d'informations (S07). L'OWASP classe l'injection de prompt et la divulgation d'informations sensibles parmi les principaux risques des applications de LLM (S11).</p>
+<h3>Que vérifier avant de confier des données à un fournisseur d'IA externe ?</h3>
+<p>Avec une API, le fournisseur garde la main sur le système (S04). La CNIL recommande d'examiner le contrat (S04) et de vérifier si le fournisseur réutilise les données transmises (S03).</p>
+<h3>Une PME a-t-elle les compétences pour héberger un modèle en local ?</h3>
+<p>C'est le point critique. En 2025, la moitié des entreprises qui n'utilisent pas l'IA évoquent le manque d'expertise, et plus de la moitié des utilisatrices s'en disent freinées (S01). Évaluez donc vos compétences internes avant de choisir le sur site. La CNIL recommande d'associer dès le départ le DPO, le RSSI et les métiers (S03).</p>
+<h2>Sources</h2>
+<ul>
+<li>(S01) « Les TIC dans les entreprises en 2025 », Insee Première n° 2120, INSEE, juillet 2026. <a href="https://www.insee.fr/fr/statistiques/9025878">https://www.insee.fr/fr/statistiques/9025878</a></li>
+<li>(S03) « Comment déployer une IA générative ? La CNIL apporte de premières précisions », CNIL, 18 juillet 2024. <a href="https://cnil.fr/fr/comment-deployer-une-ia-generative-la-cnil-apporte-de-premieres-precisions">https://cnil.fr/fr/comment-deployer-une-ia-generative-la-cnil-apporte-de-premieres-precisions</a></li>
+<li>(S04) « Les questions-réponses de la CNIL sur l'utilisation d'un système d'IA générative », CNIL, 18 juillet 2024. <a href="https://cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative">https://cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative</a></li>
+<li>(S05) « Bac à sable IA et services publics : les recommandations de la CNIL aux lauréats », CNIL, mars 2025. <a href="https://cnil.fr/sites/cnil/files/2025-04/bac_a_sable_recommandations.pdf">https://cnil.fr/sites/cnil/files/2025-04/bac_a_sable_recommandations.pdf</a></li>
+<li>(S06) « Recommandations de sécurité pour un système d'IA générative », guide ANSSI-PA-102, ANSSI, 29 avril 2024. <a href="https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-pour-un-systeme-dia-generative">https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-pour-un-systeme-dia-generative</a></li>
+<li>(S07) « Comment sécuriser son IA générative : les conseils de l'Anssi », Journal du Net, 2024. <a href="https://www.journaldunet.com/intelligence-artificielle/1530211-comment-securiser-son-ia-generative-les-conseils-de-l-anssi/">https://www.journaldunet.com/intelligence-artificielle/1530211-comment-securiser-son-ia-generative-les-conseils-de-l-anssi/</a></li>
+<li>(S08) « Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks », Lewis P. et al., NeurIPS 2020, mai 2020. <a href="https://arxiv.org/abs/2005.11401">https://arxiv.org/abs/2005.11401</a></li>
+<li>(S11) « Top 10 for LLM Applications 2025 », OWASP, 2025. <a href="https://genai.owasp.org/llm-top-10/">https://genai.owasp.org/llm-top-10/</a></li>
+<li>(S16) « Mistral Small 4 », Mistral AI (annonce et documentation sur les poids des modèles), 2026. <a href="https://mistral.ai/fr/news/mistral-small-4">https://mistral.ai/fr/news/mistral-small-4</a></li>
+<li>(S22) « LLM01:2025 Prompt Injection », OWASP GenAI Security Project, 2025. <a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">https://genai.owasp.org/llmrisk/llm01-prompt-injection/</a></li>
+</ul>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Fil génératif · projet pédagogique de l’équipe A (ISEG, MBA 4e année, 2026-2027) · Maelys, Mathilde.</p>
+<p>Site d’exercice non indexé. Chaque fait est relié à une source publique. <a href="/a-propos/">Méthode et IA utilisées</a>.</p>
+</div></footer>
+</body>
+</html>
