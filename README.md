@@ -1,6 +1,6 @@
 # Fil génératif — projet pédagogique ISEG (cas pratique 2, équipe A)
 
-Blog d'exercice sur l'IA générative en entreprise, réalisé par Maelys et Mathilde dans le cadre du cours « Être visible dans les résultats des IA génératives ».
+Blog d'exercice sur l'IA générative en entreprise, réalisé par Besarioni et Mathilde dans le cadre du cours « Être visible dans les résultats des IA génératives ».
 
 Ce site est un bac à sable : il n'est pas destiné à être indexé.
 
