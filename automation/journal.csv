@@ -1,0 +1,2 @@
+date,execution,articles_lus,nouveaux,propositions_ajoutees,modele,jetons_entree,jetons_sortie,flux_en_erreur,statut
+2026-12-11 19:30 UTC,48858836559,296,20,0,gemini-flash-latest,0,0,aucun,erreur modèle : TimeoutError
