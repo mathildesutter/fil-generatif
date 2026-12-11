@@ -58,12 +58,12 @@ def appeler_gemini(titre, lien):
     corps = {
         "system_instruction": {"parts": [{"text": CONSIGNES}]},
         "contents": [{"role": "user", "parts": [{"text": "<question>" + question + "</question>\n<sources>\n" + SOURCES + "\n</sources>"}]}],
-        "generationConfig": {"temperature": 0.3},
+        "generationConfig": {"temperature": 0.3, "maxOutputTokens": 4096},
     }
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
     req = urllib.request.Request(url, data=json.dumps(corps).encode("utf-8"),
                                  headers={"Content-Type": "application/json", "x-goog-api-key": cle})
-    with urllib.request.urlopen(req, timeout=120) as r:
+    with urllib.request.urlopen(req, timeout=int(os.environ.get("TIMEOUT_MODELE", "300"))) as r:
         rep = json.loads(r.read())
     texte = "".join(p.get("text", "") for p in rep["candidates"][0]["content"]["parts"])
     usage = rep.get("usageMetadata", {})
