@@ -2,3 +2,4 @@ date,execution,articles_lus,nouveaux,propositions_ajoutees,modele,jetons_entree,
 2026-12-11 19:30 UTC,48858836559,296,20,0,gemini-flash-latest,0,0,aucun,erreur modèle : TimeoutError
 2026-12-11 19:33 UTC,48859462398,296,20,2,gemini-3.8-flash,8542,1712,aucun,succès
 2026-12-11 19:37 UTC,48860140622,297,18,2,gemini-3.8-flash,8750,1541,aucun,succès
+2026-12-11 19:40 UTC,48860585845,297,16,2,gemini-3.8-flash,8686,1725,aucun,succès
